@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linux | Interactive DSA Learning</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<aside class="sidebar">
+
+ <div class="logo">
+  <div class="logo-icon">L</div>
+  <div>
+   <b>Linux</b>
+   <small>Interactive Learning Platform</small>
+  </div>
+ </div>
+
+ <div class="menu-label">MAIN MENU</div>
+
+ <div class="menu-items" id="menu">
+
+  <button class="nav active" data-page="dashboard">
+   <span class="nav-icon">▦</span> Dashboard
+  </button>
+
+  <div class="menu-label">LEARNING MODULES</div>
+
+  <button class="nav" data-page="intro">◈ Introduction to DSA</button>
+  <button class="nav" data-page="array">▤ Array</button>
+  <button class="nav" data-page="stack">▥ Stack</button>
+  <button class="nav" data-page="queue">⇥ Queue</button>
+  <button class="nav" data-page="linked">⌁ Linked List</button>
+  <button class="nav" data-page="tree">⌘ Binary Tree</button>
+  <button class="nav" data-page="graph">♧ Graph</button>
+  <button class="nav" data-page="sorting">⇅ Sorting Algorithms</button>
+  <button class="nav" data-page="searching">⌕ Searching Algorithms</button>
+  <button class="nav" data-page="recursion">↻ Recursion</button>
+  <button class="nav" data-page="hashing">▦ Hashing</button>
+
+  <div class="menu-label">ASSESSMENT</div>
+
+  <button class="nav" data-page="quiz">✓ Practice Quiz</button>
+
+ </div>
+
+ <div class="progress-box">
+  <p>Learning Progress <b id="progressNumber">0%</b></p>
+  <div class="progress-track">
+   <div class="progress-fill" id="progressFill"></div>
+  </div>
+  <p style="color:#aebed5;margin-top:9px" id="progressInfo">
+   0 of 10 topics explored
+  </p>
+ </div>
+
+</aside>
+
+<main class="main">
+
+ <header class="header">
+  <div>
+   <small>DATA STRUCTURES & ALGORITHMS</small>
+   <h1 id="pageTitle">Dashboard Overview</h1>
+  </div>
+
+  <div class="header-actions">
+   <input class="search" id="search" placeholder="Search topics...">
+   <button class="btn secondary" id="theme">◐</button>
+  </div>
+ </header>
+
+ <div id="content"></div>
+
+ <footer>
+  Linux © 2026 | Learn • Visualize • Practice • Code
+ </footer>
+
+</main>
+</div>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
